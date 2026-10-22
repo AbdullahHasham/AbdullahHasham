@@ -22,16 +22,17 @@ I bridge enterprise software engineering with production AI systems, combining s
 ---
 
 ### 🚀 Featured Repositories
-
 | Project | Stack | Highlights |
 | :--- | :--- | :--- |
-| **[Smart Meal Planner](https://github.com/AbdullahHasham/smart-meal-planner)** | Next.js 15, React 19, tRPC, Drizzle ORM |Agentic kitchen assistant streaming personalized meal plans, smart substitutions, and live recipe swaps via SSE, wrapped in a modern glassmorphism UI. |
+| **[Smart Meal Planner](https://github.com/AbdullahHasham/smart-meal-planner)** | Next.js 15, React 19, tRPC, Drizzle ORM | Agentic kitchen assistant streaming personalized meal plans, smart substitutions, and live recipe swaps via SSE, wrapped in a modern glassmorphism UI. |
 | **[AI Gaming Suite](https://github.com/AbdullahHasham/ai-gaming-suite)** | Spring Boot 3, React 19, FastAPI, TensorFlow | Distributed monorepo featuring Hexagonal Architecture, an MCTS-driven game engine, and a RAG semantic assistant. |
 | **[Wine Quality ML Lifecycle](https://github.com/AbdullahHasham/wine-quality-machine-learning-lifecycle)** | Python, Scikit-Learn, SHAP, Docker | End-to-end predictive pipeline with explainable AI (SHAP/LIME) and a containerized inference API. |
-| **[ArticleWorld Portal](https://github.com/AbdullahHasham/articleworld)** | Spring Boot 3, Java 21, Webpack 5, PostgreSQL | Production publishing engine featuring MapStruct DTO compilation, role-based security filters, and audit logs. |
 | **[Multi-Agent Debate System](https://github.com/AbdullahHasham/multi-agent-debate-system)** | Python, LangChain, FastAPI | Autonomous multi-agent framework featuring dynamic AI debaters, an automated moderator, and an impartial judge. |
+| **[Aspect-Based Sentiment Pipeline](https://github.com/AbdullahHasham/aspect-based-sentiment-pipeline)** | Python, DeBERTa, spaCy, Ollama, PyTorch | Comparative ABSA benchmarking framework evaluating rule-based dependency parsing, fine-tuned Transformers, and local LLM zero-shot inference via a unified API interface. |
+| **[Diagnostic & Reporting Management Platform](https://github.com/AbdullahHasham/diagnostic-reporting-platform)** | Spring Boot, Spring Security, PostgreSQL, Thymeleaf | Role-based diagnostic platform featuring multi-tier RBAC for technicians and admins, automated metrics calculations, QR-coded report generation, and integrated email delivery. |
+| **[ArticleWorld Portal](https://github.com/AbdullahHasham/articleworld)** | Spring Boot 3, Java 21, Webpack 5, PostgreSQL | Production publishing engine featuring MapStruct DTO compilation, role-based security filters, and audit logs. |
 | **[Deep Learning Image Classification](https://github.com/AbdullahHasham/deep-learning-image-classification)** | PyTorch, ResNet50, Grad-CAM, Streamlit | Computer Vision pipeline comparing fine-tuned ResNet50 with custom CNNs, featuring visual Grad-CAM interpretability heatmaps. |
-| **[DevOps Orchestration](https://github.com/AbdullahHasham/devops-orchestration)** | Docker, Keycloak, RabbitMQ, PostgreSQL | Centralized infrastructure automating reverse proxy security, IAM authentication, and event broker topology. |
+| **[DevOps Orchestration](https://github.com/AbdullahHasham/devops-orchestration)** | Docker, Keycloak, RabbitMQ, PostgreSQL | Centralized infrastructure automating reverse proxy security, IAM authentication, and event broker topology. | |
 
 ---
 
