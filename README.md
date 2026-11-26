@@ -14,9 +14,9 @@ I bridge enterprise software engineering with production AI systems, combining s
 
 ### 🛠️ Technical Skills
 
-* **AI, Agents & ML:** Generative AI & LLMs, Multi-Agent Systems (Microsoft Agent Framework, MCP, LangChain), RAG & Semantic Search (Bi-Encoders, Cross-Encoders), Pydantic, PyTorch, Scikit-Learn, SHAP, Computer Vision
-* **Backend & Databases:** Java 21 (Spring Boot, JPA), Python (FastAPI), Microservices, REST APIs, PostgreSQL, Drizzle ORM, MongoDB, ChromaDB, RabbitMQ
-* **Web & Frontend:** TypeScript, React 19, Next.js 15, tRPC, NextAuth.js, Server-Sent Events (SSE), Tailwind CSS
+* **AI, Agents & ML:** Generative AI & LLMs, Machine Learning, Deep Learning, Multi-Agent Systems (Microsoft Agent Framework, MCP, LangChain), RAG & Semantic Search (Bi-Encoders, Cross-Encoders), Pydantic, PyTorch, Scikit-Learn, Computer Vision
+* **Backend & Databases:** Java (Spring Boot, JPA), Python (FastAPI), Microservices, REST APIs, PostgreSQL, Drizzle ORM, MongoDB, ChromaDB, Vector Databases
+* **Web & Frontend:** TypeScript, React, Next.js 15, tRPC, NextAuth.js, Server-Sent Events (SSE), Tailwind CSS
 * **Data, Automation & DevOps:** PySpark & ETL Pipelines (Star Schema), Pandas, Power BI, n8n, Docker, Azure, Linux, GitHub Actions (CI/CD), Keycloak (OAuth2/OIDC)
 
 ---
