@@ -14,16 +14,17 @@ I bridge enterprise software engineering with production AI systems, combining s
 
 ### 🛠️ Technical Skills
 
-* **Backend & Systems:** Java (Spring Boot Framework / JPA), Python (FastAPI), Microservices, REST APIs, PostgreSQL, MongoDB, Vector Databases
-* **Web & Frontend:** React, JavaScript, TypeScript, Next.js, NextAuth.js, HTML5, CSS, SSE, Bootstrap
-* **Data, AI & ML:** Generative AI & LLMs, LLM Orchestration (RAG), Agentic Workflows, Vector Search & Databases, Machine Learning, NumPy, Pandas, Scikit-Learn, Reinforcement Learning (MCTS), PyTorch, Computer Vision (Grad-CAM)
-* **DevOps & Tools:** Azure, Docker, Linux, CI/CD Pipelines, Git, Gradle, Jira, Confluence, Agile/Scrum, JUnit, OAuth2/OIDC, Keycloak
+* **AI, Agents & ML:** Generative AI & LLMs, Multi-Agent Systems (Microsoft Agent Framework, MCP, LangChain), RAG & Semantic Search (Bi-Encoders, Cross-Encoders), Pydantic, PyTorch, Scikit-Learn, SHAP, Computer Vision
+* **Backend & Databases:** Java 21 (Spring Boot, JPA), Python (FastAPI), Microservices, REST APIs, PostgreSQL, Drizzle ORM, MongoDB, ChromaDB, RabbitMQ
+* **Web & Frontend:** TypeScript, React 19, Next.js 15, tRPC, NextAuth.js, Server-Sent Events (SSE), Tailwind CSS
+* **Data, Automation & DevOps:** PySpark & ETL Pipelines (Star Schema), Pandas, Power BI, n8n, Docker, Azure, Linux, GitHub Actions (CI/CD), Keycloak (OAuth2/OIDC)
 
 ---
 
 ### 🚀 Featured Repositories
 | Project | Stack | Highlights |
 | :--- | :--- | :--- |
+| **[Council of Achrona (HTF 2026)](https://github.com/AbdullahHasham/-achrona-hackathon-)** | Python 3.12, Microsoft Agent Framework, FastMCP, Pydantic v2 | 7-agent MCP-isolated forensic debate system featuring a zero-tool Pydantic orchestrator, deterministic citation verification, self-hosted 6-endpoint MCP server, and an interactive Council Chamber & Royal Decree UI. |
 | **[Smart Meal Planner](https://github.com/AbdullahHasham/smart-meal-planner)** | Next.js 15, React 19, tRPC, Drizzle ORM | Agentic kitchen assistant streaming personalized meal plans, smart substitutions, and live recipe swaps via SSE, wrapped in a modern glassmorphism UI. |
 | **[AI Gaming Suite](https://github.com/AbdullahHasham/ai-gaming-suite)** | Spring Boot 3, React 19, FastAPI, TensorFlow | Distributed monorepo featuring Hexagonal Architecture, an MCTS-driven game engine, and a RAG semantic assistant. |
 | **[Wine Quality ML Lifecycle](https://github.com/AbdullahHasham/wine-quality-machine-learning-lifecycle)** | Python, Scikit-Learn, SHAP, Docker | End-to-end predictive pipeline with explainable AI (SHAP/LIME) and a containerized inference API. |
@@ -32,7 +33,7 @@ I bridge enterprise software engineering with production AI systems, combining s
 | **[Diagnostic & Reporting Management Platform](https://github.com/AbdullahHasham/ebikes-management-diagnostics)** | Spring Boot, Spring Security, PostgreSQL, Thymeleaf | Role-based diagnostic platform featuring multi-tier RBAC for technicians and admins, automated metrics calculations, QR-coded report generation, and integrated email delivery. |
 | **[ArticleWorld Portal](https://github.com/AbdullahHasham/articleworld)** | Spring Boot 3, Java 21, Webpack 5, PostgreSQL | Production publishing engine featuring MapStruct DTO compilation, role-based security filters, and audit logs. |
 | **[Deep Learning Image Classification](https://github.com/AbdullahHasham/deep-learning-image-classification)** | PyTorch, ResNet50, Grad-CAM, Streamlit | Computer Vision pipeline comparing fine-tuned ResNet50 with custom CNNs, featuring visual Grad-CAM interpretability heatmaps. |
-| **[DevOps Orchestration](https://github.com/AbdullahHasham/devops-orchestration)** | Docker, Keycloak, RabbitMQ, PostgreSQL | Centralized infrastructure automating reverse proxy security, IAM authentication, and event broker topology. | |
+| **[DevOps Orchestration](https://github.com/AbdullahHasham/devops-orchestration)** | Docker, Keycloak, RabbitMQ, PostgreSQL | Centralized infrastructure automating reverse proxy security, IAM authentication, and event broker topology. |
 
 ---
 
